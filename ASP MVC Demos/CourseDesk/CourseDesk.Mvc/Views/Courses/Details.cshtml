@@ -1,0 +1,22 @@
+﻿@model CourseDesk.Mvc.Models.Course
+
+@{
+    ViewData["Title"] = "Course Details";
+}
+
+<h1>Course Details</h1>
+<a asp-action="Enroll" asp-controller="Courses" asp-route-id="@Model.Id" class="btn btn-success mt-3">
+    Enroll-Now
+</a>
+<div class="card">
+    <div class="card-body">
+        <h2>@Model.Name</h2>
+        <p>Course Id : @Model.Id</p>
+        <p>Category : @Model.Category</p>
+        <p>Duration:@Model.Duration</p>
+        <p>Fee : @Model.Fee</p>
+    </div>
+</div>
+
+<a asp-action="index" asp-controller="Courses" class="btn btn-secondary mt-3">
+    Back to Courses</a>

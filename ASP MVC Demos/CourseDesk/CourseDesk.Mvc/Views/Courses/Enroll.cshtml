@@ -1,0 +1,33 @@
+﻿@model CourseDesk.Mvc.Models.EnrollmenInput
+
+@{
+    ViewData["Title"] = "Course Erollment";
+}
+
+<h1>Course Enrollment</h1>
+
+<form asp-controller="Courses" asp-action="Enroll" method="post">
+    <input asp-for="CourseId" type="hidden" />
+    <div class="mb-3">
+        <label asp-for="ParticipantName" class="form-label"></label>
+        <input asp-for="ParticipantName" class="form-control" />
+        <span asp-validation-for="ParticipantName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Seats" class="form-label"></label>
+        <input asp-for="Seats" class="form-control" />
+        <span asp-validation-for="Seats" class="text-danger"></span>
+    </div>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <button type="submit" class="btn btn-success">Submit Enrollment</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+</form>
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}
