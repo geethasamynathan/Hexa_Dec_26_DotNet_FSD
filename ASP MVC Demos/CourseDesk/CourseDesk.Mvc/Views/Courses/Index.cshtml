@@ -1,0 +1,19 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Courses";
+    string portalName = "CourseDesk";
+    int avaialableCourses = 3;
+}
+
+@* <h1>Welcome to @portalName </h1>
+
+<p> Explore our corporate triainig Porgrams.</p>
+<p>Available Courses: @avaialableCourses</p>
+<p> Server Time:@DateTime.Now.ToString("dd-MM-yyyy HH:mm")</p> *@
+
+<h1>@ViewBag.PortalName</h1>
+<h3>@ViewData["Department"]</h3>
+<p>@ViewData["Message"]</p>
+<p> Available Courses : @ViewBag.AvailableCourses</p>

@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\views\\courses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\views\\courses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\coursedesk.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\coursedesk.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\coursedesk\\coursedesk.mvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36EA9F39-86F3-43B9-88CF-CE98458FACEA}|CourseDesk.Mvc\\CourseDesk.Mvc.csproj|solutionrelative:coursedesk.mvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4e46f1e-cf83-40aa-b568-a627394bc994}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Courses\\Index.cshtml",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Views\\Courses\\Index.cshtml",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Courses\\Index.cshtml",
+              "RelativeToolTip": "CourseDesk.Mvc\\Views\\Courses\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T04:19:08.428Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "CourseDesk.Mvc\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T04:13:37.763Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CourseDesk.Mvc",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\CourseDesk.Mvc.csproj",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\CourseDesk.Mvc.csproj",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\CourseDesk.Mvc.csproj",
+              "RelativeToolTip": "CourseDesk.Mvc\\CourseDesk.Mvc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-30T04:10:36.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CourseDesk.Mvc"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CourseDesk.Mvc\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T04:08:45.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Program.cs",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Program.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Program.cs",
+              "RelativeToolTip": "CourseDesk.Mvc\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T04:07:54.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\appsettings.Development.json",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\appsettings.Development.json",
+              "RelativeToolTip": "CourseDesk.Mvc\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-30T04:07:38.664Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\appsettings.json",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\appsettings.json",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\appsettings.json",
+              "RelativeToolTip": "CourseDesk.Mvc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-30T04:07:27.258Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "CourseDesk.Mvc\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T04:06:21.36Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CourseDesk.Mvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T03:58:44.213Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CourseDesk.Mvc\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\CourseDesk\\CourseDesk.Mvc\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CourseDesk.Mvc\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-30T03:54:31.455Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
