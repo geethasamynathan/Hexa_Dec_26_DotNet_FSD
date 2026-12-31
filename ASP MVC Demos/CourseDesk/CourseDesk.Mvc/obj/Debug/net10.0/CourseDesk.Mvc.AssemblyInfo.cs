@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CourseDesk.Mvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4ca51d872cd7432feb45f8599d964523cc680b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c60a28058611da12a2682e393a50aa1d22478271")]
 [assembly: System.Reflection.AssemblyProductAttribute("CourseDesk.Mvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CourseDesk.Mvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -12,7 +12,11 @@
 <button type="submit" class="btn btn-primary">Search</button>
 <a asp-action="Index" class="btn btn-secondary">clear</a>
 </form>
-
+@if(TempData["SuccessMessage"] is string message)
+{
+    <div class="alert alert-success">
+      @message  </div>
+}
 @{
     if (Model.Count == 0)
     {

@@ -104,8 +104,12 @@ namespace CourseDesk.Mvc.Controllers
             {
                 return View(enrollment);
             }
-
-            return Content($"Valid enrollemtn received for : {enrollment.ParticipantName}");
+            decimal totalFee = course.Fee * enrollment.Seats;
+            TempData["SuccessMessage"] = $"Thank you, {enrollment.ParticipantName}."  +
+                $" Your Request for {course.Name} was received." +
+                $" otal Fee : {totalFee:N2}";
+            return RedirectToAction(nameof(Index));
+            //return Content($"Valid enrollment received for : {enrollment.ParticipantName}");
         }
     }
 }
