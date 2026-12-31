@@ -3155,11 +3155,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+      "projectUniqueName": "C:\\Personal\\Hexa Dec 26\\Hexa_dec_26_Git\\Hexa_Dec_26_DotNet_FSD\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
       "projectName": "EFCore_Code_First_Demo1",
-      "projectPath": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+      "projectPath": "C:\\Personal\\Hexa Dec 26\\Hexa_dec_26_Git\\Hexa_Dec_26_DotNet_FSD\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
       "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-      "outputPath": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\obj\\",
+      "outputPath": "C:\\Personal\\Hexa Dec 26\\Hexa_dec_26_Git\\Hexa_Dec_26_DotNet_FSD\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,6 +1,8 @@
 
 using EFCore_Code_First_Demo1.Data;
 using Microsoft.EntityFrameworkCore;
+using EFCore_Code_First_Demo1.Repositories;
+using EFCore_Code_First_Demo1.Services;
 namespace EFCore_Code_First_Demo1
 {
     public class Program
@@ -15,6 +17,9 @@ namespace EFCore_Code_First_Demo1
             builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlServer(
                 builder.Configuration.GetConnectionString("DefaultConnection")));
 
+            builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
+            builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+            
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
