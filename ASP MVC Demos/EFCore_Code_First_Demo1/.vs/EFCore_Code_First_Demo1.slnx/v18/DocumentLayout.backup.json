@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\migrations\\20261231065951_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\migrations\\20261231065951_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|c:\\personal\\hexa dec 26\\asp mvc demos\\efcore_code_first_demo1\\efcore_code_first_demo1\\efcore_code_first_demo1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{56C1D9E9-C56B-4647-ACA6-BF6D19D2AB56}|EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj|solutionrelative:efcore_code_first_demo1\\efcore_code_first_demo1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4e46f1e-cf83-40aa-b568-a627394bc994}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261231065951_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Migrations\\20261231065951_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\Migrations\\20261231065951_InitialCreate.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Migrations\\20261231065951_InitialCreate.cs",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\Migrations\\20261231065951_InitialCreate.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:59:52.288Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Program.cs",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\Program.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Program.cs",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:54:08.368Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\appsettings.json",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\appsettings.json",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\appsettings.json",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-31T06:45:03.155Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:42:28.216Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EFCore_Code_First_Demo1",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-31T06:27:47.454Z",
+              "EditorCaption": "",
+              "OwnerCaption": "EFCore_Code_First_Demo1"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EFCore_Code_First_Demo1\\Models\\Employee.cs",
+              "ToolTip": "C:\\Personal\\Hexa Dec 26\\ASP MVC Demos\\EFCore_Code_First_Demo1\\EFCore_Code_First_Demo1\\Models\\Employee.cs",
+              "RelativeToolTip": "EFCore_Code_First_Demo1\\Models\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T06:18:18.802Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
